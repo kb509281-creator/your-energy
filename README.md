@@ -35,8 +35,8 @@ API: https://your-energy.b.goit.study/api-docs/#/
 ## GitHub Pages
 
 Workflow `.github/workflows/deploy.yml` підготовлений для main → gh-pages.
-Після підтвердження доступу до репозиторію та публікації налаштуйте Pages на gh-pages / root і перевірте статус Actions.
-Фінальний URL, W3C validator, PageSpeed Insights, відповідність точним розмірам Figma та code review викладачем потрібно перевірити після публікації; не заявляємо їх як пройдені.
+Опубліковано на [GitHub Pages](https://kb509281-creator.github.io/your-energy/) із гілки gh-pages / root. Повторний push у main запускає автоматичну збірку.
+Локальна перевірка HTML-Validate обох сторінок пройдена. Зовнішня перевірка W3C не повернула машинозчитуваний результат, PageSpeed Insights повернув HTTP 429; оцінки 90+ не підтверджено. Точну відповідність Figma та code review викладачем потрібно перевірити окремо.
 
 ## Файли
 

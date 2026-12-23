@@ -1,0 +1,9 @@
+PASS production build.
+PASS HTML-Validate, both built HTML pages (0 errors).
+PASS actual public GitHub Pages: 200, exercises and quote loaded, exercise detail modal rendered.
+PASS real read-only GoIT API requests in three categories.
+PASS full headless browser smoke tests (rating and subscription writes use mock).
+W3C hosted validator: response not machine-readable; CSS validator: response not machine-readable.
+PageSpeed Insights API: HTTP 429; no score confirmed.
+Local Lighthouse attempted, Chromium startup did not complete.
+Figma exact pixel comparison unavailable in cloud browser due to WebGL limitation.
