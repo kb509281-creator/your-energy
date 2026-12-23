@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your favorite exercises from Your Energy.">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <title>Your Energy — Favorites</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-page="favorites">
+  <load src="./partials/header.html" />
+  <main class="container exercise-section favorite-page">
+    <h1>Favorites</h1>
+    <div class="section-layout">
+      <load src="./partials/sidebar.html" />
+      <section class="results-area" aria-label="Saved exercises">
+        <p id="status" role="status" aria-live="polite"></p>
+        <ul id="results" class="exercise-grid" aria-label="Favorite exercises"></ul>
+        <nav id="pagination" class="pagination" aria-label="Result pages" hidden></nav>
+      </section>
+    </div>
+  </main>
+  <load src="./partials/footer.html" />
+  <load src="./partials/dialogs.html" />
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

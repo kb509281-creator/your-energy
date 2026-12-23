@@ -1,0 +1,4 @@
+PASS Muscles abs -> 3/4 sit-up
+PASS Body parts lower legs -> donkey calf raise
+PASS Equipment dumbbell -> dumbbell deadlift
+PASS live quote, filter listing, exercises and individual detail

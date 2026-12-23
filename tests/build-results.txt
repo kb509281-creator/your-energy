@@ -1,0 +1,31 @@
+
+> your-energy@1.0.0 build
+> vite build --base=/your-energy/
+
+vite v5.4.6 building for production...
+transforming...
+✓ 5 modules transformed.
+rendering chunks...
+computing gzip size...
+../dist/favorites.html                                        5.62 kB │ gzip: 1.94 kB
+../dist/assets/dm-sans-latin-ext-400-normal-BtiwyxMk.woff2    7.36 kB
+../dist/assets/dm-sans-latin-ext-500-normal-BJfUCQsA.woff2    7.43 kB
+../dist/assets/hero-small@2x-DsXBbAOI.webp                    8.09 kB
+../dist/assets/dm-sans-latin-ext-400-italic-BpitL8Uu.woff2    8.13 kB
+../dist/assets/dm-sans-latin-ext-400-normal-BjWJ59Pq.woff     9.98 kB
+../dist/assets/dm-sans-latin-ext-500-normal-DR84L5F-.woff    10.07 kB
+../dist/assets/dm-sans-latin-ext-400-italic-2EvOpbQN.woff    10.97 kB
+../dist/assets/water-DwV_ImNF.webp                           11.75 kB
+../dist/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2       14.20 kB
+../dist/assets/dm-sans-latin-500-normal-B9HHJjqV.woff2       14.30 kB
+../dist/assets/dm-sans-latin-400-italic-DRLHr0TN.woff2       15.14 kB
+../dist/index.html                                           16.89 kB │ gzip: 6.51 kB
+../dist/assets/dm-sans-latin-400-normal-BwCSEQnW.woff        18.36 kB
+../dist/assets/dm-sans-latin-500-normal-Dr3UlScf.woff        18.52 kB
+../dist/assets/dm-sans-latin-400-italic-i6QPgQBE.woff        19.60 kB
+../dist/assets/water@2x-XB-6C8ct.webp                        29.09 kB
+../dist/assets/hero-BQIovJMw.webp                            36.32 kB
+../dist/assets/hero@2x-CTKr5G7C.webp                        110.93 kB
+../dist/assets/main-CrBqf8m2.css                             16.06 kB │ gzip: 4.37 kB
+../dist/assets/main-D9a-Xa6N.js                              12.26 kB │ gzip: 4.69 kB │ map: 33.41 kB
+✓ built in 314ms

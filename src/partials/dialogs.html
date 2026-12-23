@@ -1,0 +1,22 @@
+<dialog id="exercise-dialog" class="exercise-dialog" aria-labelledby="modal-heading">
+  <button type="button" class="close-dialog" data-close aria-label="Close exercise details">×</button>
+  <div id="exercise-detail" class="exercise-detail"><h2 id="modal-heading">Exercise details</h2></div>
+</dialog>
+<dialog id="rating-dialog" class="rating-dialog" aria-labelledby="rating-heading">
+  <button type="button" class="close-dialog" data-close aria-label="Close rating">×</button>
+  <h2 id="rating-heading">Rating</h2>
+  <form id="rating-form">
+    <fieldset><legend id="rating-value">Choose a rating</legend>
+      <div class="stars" aria-label="Rating from one to five">
+        <label><input type="radio" name="rate" value="1" required><span aria-hidden="true">★</span><span class="sr-only">1 star</span></label>
+        <label><input type="radio" name="rate" value="2"><span aria-hidden="true">★</span><span class="sr-only">2 stars</span></label>
+        <label><input type="radio" name="rate" value="3"><span aria-hidden="true">★</span><span class="sr-only">3 stars</span></label>
+        <label><input type="radio" name="rate" value="4"><span aria-hidden="true">★</span><span class="sr-only">4 stars</span></label>
+        <label><input type="radio" name="rate" value="5"><span aria-hidden="true">★</span><span class="sr-only">5 stars</span></label>
+      </div>
+    </fieldset>
+    <label class="sr-only" for="rating-email">Email</label><input id="rating-email" type="email" placeholder="Email" required autocomplete="email">
+    <label class="sr-only" for="rating-review">Your review</label><textarea id="rating-review" rows="4" placeholder="Your comment" maxlength="500"></textarea>
+    <button class="light-button" type="submit">Send rating</button><p id="rating-status" role="status"></p>
+  </form>
+</dialog>

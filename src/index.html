@@ -1,27 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Your Energy</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./css/styles.css" />
-  </head>
-  <body>
-    <load src="./partials/header.html" icon-path="img/sprite.svg#logo" />
-
-    <main>
-      <load src="./partials/hero.html" />
-    </main>
-
-    <load src="./partials/footer.html" />
-
-    <script type="module" src="./main.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find your next workout, discover exercise guidance and save your favorite movements.">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <title>Your Energy — Exercises</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-page="home">
+  <load src="./partials/header.html" />
+  <main>
+    <load src="./partials/hero.html" />
+    <section class="exercise-section container" aria-labelledby="exercise-heading">
+      <div class="section-top">
+        <h2 id="exercise-heading">Exercises <small id="category-heading"></small></h2>
+        <div class="controls">
+          <form id="search-form" role="search" hidden>
+            <label class="sr-only" for="exercise-search">Search exercises</label>
+            <input id="exercise-search" type="search" placeholder="Search" autocomplete="off">
+            <button type="submit" aria-label="Search"><span aria-hidden="true">⌕</span></button>
+          </form>
+          <div class="filters" aria-label="Exercise categories">
+            <button type="button" class="selected" data-filter="Muscles" aria-pressed="true">Muscles</button>
+            <button type="button" data-filter="Body parts" aria-pressed="false">Body parts</button>
+            <button type="button" data-filter="Equipment" aria-pressed="false">Equipment</button>
+          </div>
+        </div>
+      </div>
+      <div class="section-layout">
+        <load src="./partials/sidebar.html" />
+        <div class="results-area">
+          <button type="button" id="back-categories" class="back-categories" hidden>← All categories</button>
+          <p id="status" role="status" aria-live="polite"></p>
+          <ul id="results" class="category-grid" aria-label="Exercise results"></ul>
+          <nav id="pagination" class="pagination" aria-label="Result pages" hidden></nav>
+        </div>
+      </div>
+    </section>
+  </main>
+  <load src="./partials/footer.html" />
+  <load src="./partials/dialogs.html" />
+  <script type="module" src="./main.js"></script>
+</body>
 </html>

@@ -1,0 +1,5 @@
+PASS responsive 375/768/1440, quote, navigation
+PASS category pagination, search, empty state, detail modal, rating PATCH (mock)
+PASS favorite persistence and removal
+PASS subscription POST (mock)
+PASS no JavaScript page errors

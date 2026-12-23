@@ -1,19 +1,15 @@
 <header class="header">
-  <div class="container">
-    <nav class="nav">
-      <a class="nav-logo" href="./index.html" aria-label="Site logo">
-        <svg class="nav-logo-icon" width="100" height="30">
-          <use href="{=$icon-path}"></use>
-        </svg>
-      </a>
-      <ul class="nav-list">
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-act}" href="./page-2.html">Page 2</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-curr}" href="./page-3.html">Page 3</a>
-        </li>
-      </ul>
-    </nav>
-  </div>
+  <nav class="container navigation" aria-label="Main navigation">
+    <a class="brand" href="./index.html" aria-label="Your Energy home">your<span>energy</span></a>
+    <button id="menu-button" class="menu-button" type="button" aria-expanded="false" aria-controls="navigation-links" aria-label="Open menu"><span aria-hidden="true">☰</span></button>
+    <div class="nav-links" id="navigation-links">
+      <a href="./index.html" data-nav="home">Home</a>
+      <a href="./favorites.html" data-nav="favorites">Favorites</a>
+    </div>
+    <div class="social-links" aria-label="Social networks">
+      <a href="https://www.facebook.com/goITclub/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+      <a href="https://www.instagram.com/goitclub/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">◎</a>
+      <a href="https://www.youtube.com/c/GoIT" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▸</a>
+    </div>
+  </nav>
 </header>
